@@ -1,0 +1,11 @@
+bank_id,bank_name,bank_type
+BK001,Aravali Bank (fictional),Public
+BK002,Ganga Bank (fictional),Public
+BK003,Deccan Bank (fictional),Private
+BK004,Konkan Bank (fictional),Private
+BK005,Himadri Bank (fictional),Private
+BK006,Narmada Bank (fictional),Public
+BK007,Sahyadri Bank (fictional),Private
+BK008,Coromandel Bank (fictional),Public
+BK009,Vindhya Bank (fictional),Small Finance
+BK010,Kaveri Bank (fictional),Payments Bank

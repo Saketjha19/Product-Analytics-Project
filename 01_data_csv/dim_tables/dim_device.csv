@@ -1,0 +1,11 @@
+device_id,os_name,device_type,os_version
+DV001,Android,Mobile,11
+DV002,Android,Mobile,12
+DV003,Android,Mobile,13
+DV004,Android,Mobile,14
+DV005,Android,Mobile,15
+DV006,iOS,Mobile,16
+DV007,iOS,Mobile,17
+DV008,iOS,Mobile,18
+DV009,Android,Tablet,14
+DV010,Web,Desktop,Browser

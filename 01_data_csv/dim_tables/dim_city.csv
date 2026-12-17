@@ -1,0 +1,21 @@
+city_id,city_name,state,region,city_tier
+CT001,Mumbai,Maharashtra,West,1
+CT002,Delhi,Delhi,North,1
+CT003,Bengaluru,Karnataka,South,1
+CT004,Hyderabad,Telangana,South,1
+CT005,Chennai,Tamil Nadu,South,1
+CT006,Kolkata,West Bengal,East,1
+CT007,Pune,Maharashtra,West,1
+CT008,Ahmedabad,Gujarat,West,1
+CT009,Jaipur,Rajasthan,North,2
+CT010,Lucknow,Uttar Pradesh,North,2
+CT011,Patna,Bihar,East,2
+CT012,Indore,Madhya Pradesh,Central,2
+CT013,Bhopal,Madhya Pradesh,Central,2
+CT014,Kochi,Kerala,South,2
+CT015,Chandigarh,Chandigarh,North,2
+CT016,Nagpur,Maharashtra,West,2
+CT017,Surat,Gujarat,West,2
+CT018,Guwahati,Assam,East,3
+CT019,Ranchi,Jharkhand,East,3
+CT020,Muzaffarpur,Bihar,East,3

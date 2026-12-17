@@ -1,0 +1,5 @@
+payment_method_id,method_name,method_group
+PM01,UPI,UPI
+PM02,Wallet,Wallet
+PM03,Debit Card,Card
+PM04,Credit Card,Card

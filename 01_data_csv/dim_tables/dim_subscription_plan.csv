@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_fee_inr,plan_features
+SP01,Starter,99,Payment alerts
+SP02,Growth,299,Alerts and analytics
+SP03,Pro,699,Analytics and faster settlement
+SP04,Enterprise,1499,Multi-store tools
